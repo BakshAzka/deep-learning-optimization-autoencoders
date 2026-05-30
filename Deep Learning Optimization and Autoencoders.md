@@ -1,18 +1,15 @@
 g Optimization and Autoencoders
 
-## Overview
-This project explores fundamental deep learning concepts through three comprehensive modules: optimization algorithms with line search methods, autoencoder architectures for unsupervised learning, and medical image segmentation using encoder-decoder networks. The implementation covers theoretical foundations and practical applications in neural network training and computer vision.
-
 ## 🎯 Key Features
 
-### Part 1: Optimization Methods and Line Search Algorithms (50 Points)
+### Part 1: Optimization Methods and Line Search Algorithms
 - **Gradient Descent Variants**: Multiple step-size strategies for optimization
 - **Constant Step Size**: Fixed learning rate gradient descent
 - **Exact Line Search**: Optimal step size computation at each iteration
 - **Backtracking Line Search**: Armijo condition for adaptive step sizing
 - **Convergence Analysis**: Visualization and comparison of optimization trajectories
 
-### Part 2: Linear and Convolutional Autoencoders (75 Points)
+### Part 2: Linear and Convolutional Autoencoders 
 - **Linear Autoencoders**: Fully-connected encoder-decoder architectures
 - **CNN Autoencoders**: Convolutional neural network-based autoencoders
 - **Dimensionality Reduction**: Learning compressed representations
@@ -20,7 +17,7 @@ This project explores fundamental deep learning concepts through three comprehen
 - **Latent Space Analysis**: Understanding learned representations
 - **Clustering Evaluation**: K-means on learned embeddings
 
-### Part 3: Medical Image Segmentation (50 Points)
+### Part 3: Medical Image Segmentation 
 - **Brain Tumor Segmentation**: Autoencoder for MRI scan analysis
 - **Encoder-Decoder Architecture**: Symmetrical U-Net style network
 - **Binary Mask Prediction**: Pixel-wise tumor classification
@@ -353,21 +350,6 @@ IoU = TP / (TP + FP + FN)
 - Discussion of trade-offs
 - Insights into convergence behavior
 
-## 🌟 Advanced Extensions
-
-### Potential Improvements
-- **Part 1**: Implement more advanced optimizers (Adam, RMSprop)
-- **Part 2**: Variational Autoencoders (VAEs), Denoising Autoencoders
-- **Part 3**: U-Net with skip connections, attention mechanisms, 3D segmentation
-
-## 📝 Implementation Notes
-
-### Best Practices
-- Use appropriate batch sizes for memory constraints
-- Monitor training/validation loss to detect overfitting
-- Save model checkpoints during training
-- Normalize data for stable training
-- Use GPU acceleration when available (CUDA/MPS)
 
 ### Common Pitfalls
 - **Part 1**: Choosing inappropriate step sizes (too large → divergence)
