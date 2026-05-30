@@ -1,0 +1,60 @@
+{
+    "Task 1": {
+        "Train Loss (Last Epoch)":0.0104,
+        "Test Loss (Last Epoch)":0.0107
+    },
+    "Task 2": {
+        "Train Loss (Last Epoch)":  0.0046,
+        "Test Loss (Last Epoch)":0.0046
+    },
+    "Task 3": {
+        "Train Loss (Last Epoch)": 0.2662558886669338,
+        "Test Loss (Last Epoch)": 0.27075561503820783
+    },
+    "Task 4": {
+        "Train Loss (Last Epoch)": 0.25706852931203616,
+        "Test Loss (Last Epoch)": 0.2567858420595338
+    },
+    "Task 5": {
+        "Train Loss (Last Epoch)": 0.1546,
+        "Train Accuracy (Last Epoch)": 94.77,
+        "Test Loss (Original Dataset)": 0.7837,
+        "Test Accuracy (Original Dataset)": 78.65,
+        "Test Precision (Original Dataset)": 0.7934,
+        "Test Recall (Original Dataset)": 0.7865,
+        "Test F1 Score (Original Dataset)": 0.7872,
+        
+        "Test Loss (LAERecon Dataset)": 3.1130,
+        "Test Accuracy (LAERecon Dataset)": 32.21,
+        "Test Precision (LAERecon Dataset)": 0.4945,
+        "Test Recall (LAERecon Dataset)": 0.3221,
+        "Test F1 Score (LAERecon Dataset)": 0.3021,
+        
+        "Test Loss (CAERecon Dataset)": 1.5045,
+        "Test Accuracy (CAERecon Dataset)": 59.38,
+        "Test Precision (CAERecon Dataset)": 0.6779,
+        "Test Recall (CAERecon Dataset)": 0.5938,
+        "Test F1 Score (CAERecon Dataset)": 0.6065
+    },
+    "Task 6": {
+        "Train Loss (Last Epoch)": 0.0000,
+        "Train Accuracy (Last Epoch)": 99.35,
+        "Test Loss (Original Dataset)": 0.4897,
+        "Test Accuracy (Original Dataset)": 99.35,
+        "Test Precision (Original Dataset)": 0.9935,
+        "Test Recall (Original Dataset)": 0.9935,
+        "Test F1 Score (Original Dataset)": 0.9935,
+
+        "Test Loss (LAEDenoise Dataset)": 0.0340,
+        "Test Accuracy (LAEDenoise Dataset)": 92.55,
+        "Test Precision (LAEDenoise Dataset)": 0.9269,
+        "Test Recall (LAEDenoise Dataset)": 0.9255,
+        "Test F1 Score (LAEDenoise Dataset)": 0.9248,
+
+        "Test Loss (CAEDenoise Dataset)": 0.0340,
+        "Test Accuracy (CAEDenoise Dataset)": 92.55,
+        "Test Precision (CAEDenoise Dataset)": 0.9269,
+        "Test Recall (CAEDenoise Dataset)": 0.9255,
+        "Test F1 Score (CAEDenoise Dataset)": 0.9248
+    }
+}
